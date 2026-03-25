@@ -3,16 +3,16 @@ import { SectionHeading } from "@/components/shared/SectionHeading";
 
 const steps = [
   {
-    title: "1. Choose your language goals",
-    description: "Set what matters most to you, from travel confidence to professional communication."
+    title: "1. Define the service need",
+    description: "Share the language, setting, timeline, and service type required for your organization or case."
   },
   {
-    title: "2. Practice with guided sessions",
-    description: "Follow focused conversation modules built around practical scenarios and daily habits."
+    title: "2. We assign the right support",
+    description: "Our team coordinates qualified interpreters or translators based on the context, subject matter, and delivery requirements."
   },
   {
-    title: "3. Improve with targeted feedback",
-    description: "Receive clear, actionable insights after each session to keep progressing with confidence."
+    title: "3. Deliver with precision",
+    description: "Services are carried out with professionalism, discretion, and documentation standards appropriate to the engagement."
   }
 ];
 
@@ -21,9 +21,9 @@ export function HowItWorksSection() {
     <section className="bg-white py-20 sm:py-24">
       <Container>
         <SectionHeading
-          eyebrow="How It Works"
-          title="A simple process that keeps your momentum"
-          description="From setup to confident conversation, each step is designed to feel focused and manageable."
+          eyebrow="Process"
+          title="A clear and dependable service process"
+          description="From intake to delivery, our approach is designed to support institutions that require accuracy, responsiveness, and trusted communication."
         />
         <div className="mt-12 grid gap-6 md:grid-cols-3">
           {steps.map((step) => (

@@ -7,18 +7,18 @@ export function HeroSection() {
         <div className="mx-auto max-w-4xl text-center">
           <p className="text-sm font-semibold uppercase tracking-[0.22em] text-primary">Connect Languages</p>
           <h1 className="text-balance mt-6 text-4xl font-semibold tracking-tight text-ink sm:text-5xl lg:text-6xl">
-            Learn languages through meaningful conversation.
+            Trusted language access for critical services and institutions.
           </h1>
           <p className="text-pretty mx-auto mt-6 max-w-2xl text-base leading-relaxed text-muted sm:text-lg">
-            Build confidence faster with guided speaking sessions, personalized paths, and a learning flow designed
-            for real-world fluency.
+            Connect Languages delivers professional interpretation and certified translation for hospitals, courts,
+            legal systems, and public agencies where accuracy, confidentiality, and compliance matter most.
           </p>
           <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
             <button className="w-full rounded-xl bg-primary px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-blue-700 sm:w-auto">
-              Start Learning
+              Request Language Services
             </button>
             <button className="w-full rounded-xl border border-slate-300 px-6 py-3 text-sm font-semibold text-ink transition-colors hover:bg-slate-50 sm:w-auto">
-              See How It Works
+              View Service Process
             </button>
           </div>
         </div>

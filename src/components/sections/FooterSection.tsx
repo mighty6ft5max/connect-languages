@@ -1,6 +1,6 @@
 import { Container } from "@/components/shared/Container";
 
-const footerLinks = ["About", "Features", "Contact"];
+const footerLinks = ["Services", "Industries", "Contact"];
 
 export function FooterSection() {
   return (

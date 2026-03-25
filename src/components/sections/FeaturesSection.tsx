@@ -4,18 +4,18 @@ import { SectionHeading } from "@/components/shared/SectionHeading";
 
 const features = [
   {
-    title: "Personalized Learning Paths",
-    description: "Get a roadmap that adapts to your goals, level, and daily progress.",
+    title: "Interpretation Across Settings",
+    description: "Provide in-person, phone, and video interpretation for healthcare, legal, court, and public service environments.",
     icon: "🧭"
   },
   {
-    title: "Guided Conversation Practice",
-    description: "Practice speaking with contextual prompts that mirror real interactions.",
+    title: "Certified Document Translation",
+    description: "Deliver accurate translations for official records, legal filings, medical documents, and institutional communications.",
     icon: "💬"
   },
   {
-    title: "Clear Progress Insights",
-    description: "Track confidence, consistency, and milestones with focused analytics.",
+    title: "Reliable, Compliant Delivery",
+    description: "Support sensitive communications with rigorous quality standards, confidentiality, and dependable turnaround.",
     icon: "📈"
   }
 ];
@@ -25,9 +25,9 @@ export function FeaturesSection() {
     <section className="bg-surface py-20 sm:py-24">
       <Container>
         <SectionHeading
-          eyebrow="Features"
-          title="Everything you need to build real fluency"
-          description="Connect Languages combines structure, practice, and feedback so every session moves you forward."
+          eyebrow="Services"
+          title="Language services built for high-stakes communication"
+          description="We help institutions communicate clearly across languages with professional support tailored to essential public-facing and regulated environments."
         />
         <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {features.map((feature) => (
