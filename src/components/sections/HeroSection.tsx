@@ -1,10 +1,20 @@
 import { Container } from "@/components/shared/Container";
 
+const LOGO_PUBLIC_ID = "connect-languages/app/logo_ayidy5";
+const logoUrl = `https://res.cloudinary.com/maxime-associates/image/upload/h_96,f_auto,q_auto/${LOGO_PUBLIC_ID}.png`;
+
 export function HeroSection() {
   return (
     <section className="relative overflow-hidden border-b border-slate-100 bg-white py-20 sm:py-28">
       <Container>
         <div className="mx-auto max-w-4xl text-center">
+          <img
+            src={logoUrl}
+            alt="Connect Languages"
+            width={96}
+            height={96}
+            className="mx-auto mb-6 h-24 w-auto"
+          />
           <p className="text-sm font-semibold uppercase tracking-[0.22em] text-primary">Connect Languages</p>
           <h1 className="text-balance mt-6 text-4xl font-semibold tracking-tight text-ink sm:text-5xl lg:text-6xl">
             Trusted language access for critical services and institutions.
